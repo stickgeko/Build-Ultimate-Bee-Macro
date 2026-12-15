@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>UltimateBeeMacro</AssemblyName>
+    <RootNamespace>UBM.App</RootNamespace>
+    <Version>0.1.0</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../UBM.Core/UBM.Core.csproj" />
+    <ProjectReference Include="../UBM.Vision/UBM.Vision.csproj" />
+    <ProjectReference Include="../UBM.Windows/UBM.Windows.csproj" />
+  </ItemGroup>
+</Project>
